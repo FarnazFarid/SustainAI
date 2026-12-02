@@ -1,0 +1,21 @@
+# Evaluation datasets - do not commit
+data/*.csv
+data/*.xlsx
+
+# Keep the data documentation
+!data/README.md
+
+# Secrets and environment files
+.env
+*.key
+secrets.*
+
+# Python temporary files
+__pycache__/
+*.pyc
+
+# Jupyter temporary files
+.ipynb_checkpoints/
+
+# Local/temporary results
+results/*_pilot.csv

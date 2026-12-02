@@ -41,6 +41,11 @@ Model-level summaries are available in the [`results`](results/) directory:
 
 - [`sustainai_model_summary.csv`](results/sustainai_model_summary.csv)
 - [`correct_vs_incorrect_comparison.csv`](results/correct_vs_incorrect_comparison.csv)
+### Relationship to the Preprint
+
+The accompanying SustainAI preprint reports the broader study with five models across 3,270 inference runs. This public repository currently provides a reproducible evaluation for four of those models across 654 common evaluation cases per model (2,616 inference runs).
+
+The fifth model in the broader study, Gemma-2-9B-IT, was evaluated using 4-bit NF4 quantisation and is not currently included in the public reproduction. Results from the public reproduction and the broader preprint should therefore be interpreted within their respective experimental settings.
 
 ## Environmental Measurement
 
@@ -50,10 +55,39 @@ Energy and water impacts are then estimated using explicitly stated modelling as
 
 Current reference assumptions include:
 
-- **PUE:** 1.2
 - **Physical water-use reference:** 1.8 L/kWh
 
 These values are modelling assumptions and should not be interpreted as direct measurements of data-centre water consumption. The current implementation also does not apply an arbitrary environmental penalty to incorrect responses. Instead, correct and incorrect outputs are compared empirically.
+
+## What SustainAI Adds
+
+SustainAI treats environmental accountability as more than raw water consumption.
+
+The framework brings together:
+
+- inference-level energy and physical-water estimation
+- regional water-stress context
+- reliability-aware measures such as water per correct answer
+- comparison of environmental cost for correct and incorrect responses
+- capacity-aware water-conscious routing
+- user-facing environmental transparency
+- human-centred and community-responsive design
+
+The aim is to move AI water accountability beyond infrastructure-level optimisation towards information and tools that researchers, organisations, developers and everyday AI users can understand and act on.
+
+## Water-Aware Routing
+
+The broader SustainAI framework evaluates routing across nine real-world AI data-centre locations used as simulated regional scenarios.
+
+Inference is not physically executed at these nine locations. Regional location affects the stress-adjusted environmental impact through geographic water-stress information.
+
+The framework compares:
+
+- round-robin routing
+- lowest-water-stress routing
+- SustainAI routing with a 30% rolling capacity constraint
+
+This allows SustainAI to examine the trade-off between reducing water stress and avoiding concentration of AI workloads in a single location.
 
 ## Evaluation Dataset
 

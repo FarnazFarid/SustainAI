@@ -1,0 +1,9 @@
+model,is_incorrect,mean_estimated_water_ml,median_estimated_water_ml
+Gemma-2-2B-IT,False,0.0884,0.0905
+Gemma-2-2B-IT,True,0.0927,0.0892
+Phi-3-mini-4k-instruct,False,0.1151,0.1109
+Phi-3-mini-4k-instruct,True,0.1272,0.1184
+Qwen2.5-3B-Instruct,False,0.1306,0.1297
+Qwen2.5-3B-Instruct,True,0.1463,0.1426
+Llama-3.2-3B-Instruct,False,0.10711221274594629,0.104811726041554
+Llama-3.2-3B-Instruct,True,0.11402849459039274,0.11139240654725635

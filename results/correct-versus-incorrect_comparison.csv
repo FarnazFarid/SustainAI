@@ -1,0 +1,11 @@
+model,is_incorrect,n,mean_duration_sec,median_duration_sec,mean_gpu_energy_kwh,median_gpu_energy_kwh,mean_estimated_water_ml,median_estimated_water_ml,source_file,study_phase
+Llama-3.2-3B-Instruct,FALSE,478,2.721437281,2.650742106,4.96E-05,4.85E-05,0.107112213,0.104811726,correct_vs_incorrect_environmental_comparison_LLMA.csv,full_run
+Llama-3.2-3B-Instruct,TRUE,176,2.880855999,2.825843817,5.28E-05,5.16E-05,0.114028495,0.111392407,correct_vs_incorrect_environmental_comparison_LLMA.csv,full_run
+gemma-2-2b-it,FALSE,397,2.236827009,2.274699168,4.09E-05,4.19E-05,0.088414274,0.090542381,correct_vs_incorrect_environmental_comparison_gemma.csv,full_run
+gemma-2-2b-it,TRUE,257,2.334629826,2.25831675,4.29E-05,4.13E-05,0.092659442,0.089212873,correct_vs_incorrect_environmental_comparison_gemma.csv,full_run
+Phi-3-mini-4k-instruct,FALSE,529,2.923572009,2.810966118,5.33E-05,5.14E-05,0.115055066,0.110917433,correct_vs_incorrect_environmental_comparison_phi.csv,full_run
+Phi-3-mini-4k-instruct,TRUE,125,3.238233393,2.963141175,5.89E-05,5.48E-05,0.127207864,0.118367387,correct_vs_incorrect_environmental_comparison_phi.csv,full_run
+gemma-2-9b-it,FALSE,20,41.2841731,41.19868029,0.000447457,0.000446582,0.966507091,0.964617252,correct_vs_incorrect_environmental_comparison_pilot_gemma9b.csv,pilot
+gemma-2-9b-it,TRUE,10,51.28230697,52.43597111,0.000540067,0.000540354,1.166545613,1.167165027,correct_vs_incorrect_environmental_comparison_pilot_gemma9b.csv,pilot
+Qwen2.5-3B-Instruct,FALSE,542,3.28694451,3.23962994,6.04E-05,6.00E-05,0.13056927,0.129662636,correct_vs_incorrect_environmental_comparison_qwen.csv,full_run
+Qwen2.5-3B-Instruct,TRUE,112,3.655683652,3.554130647,6.78E-05,6.60E-05,0.146341074,0.142630026,correct_vs_incorrect_environmental_comparison_qwen.csv,full_run

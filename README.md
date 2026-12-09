@@ -10,17 +10,23 @@ The project aims to help researchers, developers, organisations and
 communities better understand the environmental costs of AI and
 make more informed decisions about its use.
 
-## Run the Prototype
+## Run SustainAI in Google Colab
 
-SustainAI provides experimental notebooks that can be viewed on
-GitHub or opened in Google Colab.
+SustainAI provides two experimental notebooks.
 
-The repository contains two experimental configurations:
+### Original Manuscript Experiment
 
-- **Original manuscript experiment:** The five-model evaluation
-  supporting the SustainAI research manuscript.
-- **Revised experiment:** A subsequent five-model evaluation using
-  updated model configurations and environmental assumptions.
+This notebook contains the original five-model evaluation,
+including Gemma 9B with 4-bit NF4 quantisation.
+
+https://colab.research.google.com/assets/colab-badge.svg](https://colab.research.google.com/github/FarnazFarid/SustainAI/blob/main/code/original_experiment.ipynb)
+
+### Revised Five-Model Experiment
+
+This notebook contains the subsequent five-model evaluation
+using updated experimental configurations.
+
+https://colab.research.google.com/assets/colab-badge.svg](https://colab.research.google.com/github/FarnazFarid/SustainAI/blob/main/code/revised_five_model_experiment.ipynb)
 
 ### Experimental Code
 

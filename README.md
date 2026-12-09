@@ -19,14 +19,15 @@ SustainAI provides two experimental notebooks.
 This notebook contains the original five-model evaluation,
 including Gemma 9B with 4-bit NF4 quantisation.
 
-https://colab.research.google.com/assets/colab-badge.svg](https://colab.research.google.com/github/FarnazFarid/SustainAI/blob/main/code/original_experiment.ipynb)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/FarnazFarid/SustainAI/blob/main/code/original_experiment.ipynb)
+
 
 ### Revised Five-Model Experiment
 
 This notebook contains the subsequent five-model evaluation
 using updated experimental configurations.
 
-https://colab.research.google.com/assets/colab-badge.svg](https://colab.research.google.com/github/FarnazFarid/SustainAI/blob/main/code/revised_five_model_experiment.ipynb)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/FarnazFarid/SustainAI/blob/main/code/revised_five_model_experiment.ipynb)
 
 ### Experimental Code
 

@@ -24,7 +24,7 @@ The repository contains two experimental configurations:
 
 ### Experimental Code
 
-- [Original manuscript experiment](code/original_journal_experiment.ipynb)
+- [Original manuscript experiment](code/original_experiment.ipynb)
 - [Original water and routing analysis](code/water_routing_analysis.py)
 - [Revised five-model experiment](code/revised_five_model_experiment.ipynb)
 

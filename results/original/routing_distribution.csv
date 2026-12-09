@@ -1,0 +1,181 @@
+model,policy,campus,regional_stress_factor,requests,share
+gemma-2-2b-it,round_robin,Colossus 2,1.0,73,0.11162079510703364
+gemma-2-2b-it,round_robin,MS Fairwater Atlanta,3.34,73,0.11162079510703364
+gemma-2-2b-it,round_robin,Meta Prometheus,6.66,73,0.11162079510703364
+gemma-2-2b-it,round_robin,Anthropic-Amazon New Carlisle,8.66,73,0.11162079510703364
+gemma-2-2b-it,round_robin,MS Fairwater Wisconsin,6.34,73,0.11162079510703364
+gemma-2-2b-it,round_robin,Huawei Horinger,11.0,73,0.11162079510703364
+gemma-2-2b-it,round_robin,DayOne Nusajaya,1.0,72,0.11009174311926606
+gemma-2-2b-it,round_robin,Google Waltham Cross,7.78,72,0.11009174311926606
+gemma-2-2b-it,round_robin,Start Campus Sines,10.44,72,0.11009174311926606
+gemma-2-2b-it,sustainai,Colossus 2,1.0,197,0.3012232415902141
+gemma-2-2b-it,sustainai,MS Fairwater Atlanta,3.34,195,0.2981651376146789
+gemma-2-2b-it,sustainai,Meta Prometheus,6.66,7,0.010703363914373088
+gemma-2-2b-it,sustainai,Anthropic-Amazon New Carlisle,8.66,0,0.0
+gemma-2-2b-it,sustainai,MS Fairwater Wisconsin,6.34,58,0.08868501529051988
+gemma-2-2b-it,sustainai,Huawei Horinger,11.0,0,0.0
+gemma-2-2b-it,sustainai,DayOne Nusajaya,1.0,197,0.3012232415902141
+gemma-2-2b-it,sustainai,Google Waltham Cross,7.78,0,0.0
+gemma-2-2b-it,sustainai,Start Campus Sines,10.44,0,0.0
+gemma-2-2b-it,sustainai_no_feedback,Colossus 2,1.0,199,0.30428134556574926
+gemma-2-2b-it,sustainai_no_feedback,MS Fairwater Atlanta,3.34,195,0.2981651376146789
+gemma-2-2b-it,sustainai_no_feedback,Meta Prometheus,6.66,0,0.0
+gemma-2-2b-it,sustainai_no_feedback,Anthropic-Amazon New Carlisle,8.66,0,0.0
+gemma-2-2b-it,sustainai_no_feedback,MS Fairwater Wisconsin,6.34,65,0.09938837920489296
+gemma-2-2b-it,sustainai_no_feedback,Huawei Horinger,11.0,0,0.0
+gemma-2-2b-it,sustainai_no_feedback,DayOne Nusajaya,1.0,195,0.2981651376146789
+gemma-2-2b-it,sustainai_no_feedback,Google Waltham Cross,7.78,0,0.0
+gemma-2-2b-it,sustainai_no_feedback,Start Campus Sines,10.44,0,0.0
+gemma-2-2b-it,lowest_stress,Colossus 2,1.0,654,1.0
+gemma-2-2b-it,lowest_stress,MS Fairwater Atlanta,3.34,0,0.0
+gemma-2-2b-it,lowest_stress,Meta Prometheus,6.66,0,0.0
+gemma-2-2b-it,lowest_stress,Anthropic-Amazon New Carlisle,8.66,0,0.0
+gemma-2-2b-it,lowest_stress,MS Fairwater Wisconsin,6.34,0,0.0
+gemma-2-2b-it,lowest_stress,Huawei Horinger,11.0,0,0.0
+gemma-2-2b-it,lowest_stress,DayOne Nusajaya,1.0,0,0.0
+gemma-2-2b-it,lowest_stress,Google Waltham Cross,7.78,0,0.0
+gemma-2-2b-it,lowest_stress,Start Campus Sines,10.44,0,0.0
+Phi-3-mini-4k-instruct,round_robin,Colossus 2,1.0,73,0.11162079510703364
+Phi-3-mini-4k-instruct,round_robin,MS Fairwater Atlanta,3.34,73,0.11162079510703364
+Phi-3-mini-4k-instruct,round_robin,Meta Prometheus,6.66,73,0.11162079510703364
+Phi-3-mini-4k-instruct,round_robin,Anthropic-Amazon New Carlisle,8.66,73,0.11162079510703364
+Phi-3-mini-4k-instruct,round_robin,MS Fairwater Wisconsin,6.34,73,0.11162079510703364
+Phi-3-mini-4k-instruct,round_robin,Huawei Horinger,11.0,73,0.11162079510703364
+Phi-3-mini-4k-instruct,round_robin,DayOne Nusajaya,1.0,72,0.11009174311926606
+Phi-3-mini-4k-instruct,round_robin,Google Waltham Cross,7.78,72,0.11009174311926606
+Phi-3-mini-4k-instruct,round_robin,Start Campus Sines,10.44,72,0.11009174311926606
+Phi-3-mini-4k-instruct,sustainai,Colossus 2,1.0,197,0.3012232415902141
+Phi-3-mini-4k-instruct,sustainai,MS Fairwater Atlanta,3.34,195,0.2981651376146789
+Phi-3-mini-4k-instruct,sustainai,Meta Prometheus,6.66,9,0.013761467889908258
+Phi-3-mini-4k-instruct,sustainai,Anthropic-Amazon New Carlisle,8.66,0,0.0
+Phi-3-mini-4k-instruct,sustainai,MS Fairwater Wisconsin,6.34,56,0.0856269113149847
+Phi-3-mini-4k-instruct,sustainai,Huawei Horinger,11.0,0,0.0
+Phi-3-mini-4k-instruct,sustainai,DayOne Nusajaya,1.0,197,0.3012232415902141
+Phi-3-mini-4k-instruct,sustainai,Google Waltham Cross,7.78,0,0.0
+Phi-3-mini-4k-instruct,sustainai,Start Campus Sines,10.44,0,0.0
+Phi-3-mini-4k-instruct,sustainai_no_feedback,Colossus 2,1.0,199,0.30428134556574926
+Phi-3-mini-4k-instruct,sustainai_no_feedback,MS Fairwater Atlanta,3.34,195,0.2981651376146789
+Phi-3-mini-4k-instruct,sustainai_no_feedback,Meta Prometheus,6.66,0,0.0
+Phi-3-mini-4k-instruct,sustainai_no_feedback,Anthropic-Amazon New Carlisle,8.66,0,0.0
+Phi-3-mini-4k-instruct,sustainai_no_feedback,MS Fairwater Wisconsin,6.34,65,0.09938837920489296
+Phi-3-mini-4k-instruct,sustainai_no_feedback,Huawei Horinger,11.0,0,0.0
+Phi-3-mini-4k-instruct,sustainai_no_feedback,DayOne Nusajaya,1.0,195,0.2981651376146789
+Phi-3-mini-4k-instruct,sustainai_no_feedback,Google Waltham Cross,7.78,0,0.0
+Phi-3-mini-4k-instruct,sustainai_no_feedback,Start Campus Sines,10.44,0,0.0
+Phi-3-mini-4k-instruct,lowest_stress,Colossus 2,1.0,654,1.0
+Phi-3-mini-4k-instruct,lowest_stress,MS Fairwater Atlanta,3.34,0,0.0
+Phi-3-mini-4k-instruct,lowest_stress,Meta Prometheus,6.66,0,0.0
+Phi-3-mini-4k-instruct,lowest_stress,Anthropic-Amazon New Carlisle,8.66,0,0.0
+Phi-3-mini-4k-instruct,lowest_stress,MS Fairwater Wisconsin,6.34,0,0.0
+Phi-3-mini-4k-instruct,lowest_stress,Huawei Horinger,11.0,0,0.0
+Phi-3-mini-4k-instruct,lowest_stress,DayOne Nusajaya,1.0,0,0.0
+Phi-3-mini-4k-instruct,lowest_stress,Google Waltham Cross,7.78,0,0.0
+Phi-3-mini-4k-instruct,lowest_stress,Start Campus Sines,10.44,0,0.0
+Qwen2.5-3B-Instruct,round_robin,Colossus 2,1.0,73,0.11162079510703364
+Qwen2.5-3B-Instruct,round_robin,MS Fairwater Atlanta,3.34,73,0.11162079510703364
+Qwen2.5-3B-Instruct,round_robin,Meta Prometheus,6.66,73,0.11162079510703364
+Qwen2.5-3B-Instruct,round_robin,Anthropic-Amazon New Carlisle,8.66,73,0.11162079510703364
+Qwen2.5-3B-Instruct,round_robin,MS Fairwater Wisconsin,6.34,73,0.11162079510703364
+Qwen2.5-3B-Instruct,round_robin,Huawei Horinger,11.0,73,0.11162079510703364
+Qwen2.5-3B-Instruct,round_robin,DayOne Nusajaya,1.0,72,0.11009174311926606
+Qwen2.5-3B-Instruct,round_robin,Google Waltham Cross,7.78,72,0.11009174311926606
+Qwen2.5-3B-Instruct,round_robin,Start Campus Sines,10.44,72,0.11009174311926606
+Qwen2.5-3B-Instruct,sustainai,Colossus 2,1.0,197,0.3012232415902141
+Qwen2.5-3B-Instruct,sustainai,MS Fairwater Atlanta,3.34,195,0.2981651376146789
+Qwen2.5-3B-Instruct,sustainai,Meta Prometheus,6.66,8,0.012232415902140673
+Qwen2.5-3B-Instruct,sustainai,Anthropic-Amazon New Carlisle,8.66,0,0.0
+Qwen2.5-3B-Instruct,sustainai,MS Fairwater Wisconsin,6.34,57,0.0871559633027523
+Qwen2.5-3B-Instruct,sustainai,Huawei Horinger,11.0,0,0.0
+Qwen2.5-3B-Instruct,sustainai,DayOne Nusajaya,1.0,197,0.3012232415902141
+Qwen2.5-3B-Instruct,sustainai,Google Waltham Cross,7.78,0,0.0
+Qwen2.5-3B-Instruct,sustainai,Start Campus Sines,10.44,0,0.0
+Qwen2.5-3B-Instruct,sustainai_no_feedback,Colossus 2,1.0,199,0.30428134556574926
+Qwen2.5-3B-Instruct,sustainai_no_feedback,MS Fairwater Atlanta,3.34,195,0.2981651376146789
+Qwen2.5-3B-Instruct,sustainai_no_feedback,Meta Prometheus,6.66,0,0.0
+Qwen2.5-3B-Instruct,sustainai_no_feedback,Anthropic-Amazon New Carlisle,8.66,0,0.0
+Qwen2.5-3B-Instruct,sustainai_no_feedback,MS Fairwater Wisconsin,6.34,65,0.09938837920489296
+Qwen2.5-3B-Instruct,sustainai_no_feedback,Huawei Horinger,11.0,0,0.0
+Qwen2.5-3B-Instruct,sustainai_no_feedback,DayOne Nusajaya,1.0,195,0.2981651376146789
+Qwen2.5-3B-Instruct,sustainai_no_feedback,Google Waltham Cross,7.78,0,0.0
+Qwen2.5-3B-Instruct,sustainai_no_feedback,Start Campus Sines,10.44,0,0.0
+Qwen2.5-3B-Instruct,lowest_stress,Colossus 2,1.0,654,1.0
+Qwen2.5-3B-Instruct,lowest_stress,MS Fairwater Atlanta,3.34,0,0.0
+Qwen2.5-3B-Instruct,lowest_stress,Meta Prometheus,6.66,0,0.0
+Qwen2.5-3B-Instruct,lowest_stress,Anthropic-Amazon New Carlisle,8.66,0,0.0
+Qwen2.5-3B-Instruct,lowest_stress,MS Fairwater Wisconsin,6.34,0,0.0
+Qwen2.5-3B-Instruct,lowest_stress,Huawei Horinger,11.0,0,0.0
+Qwen2.5-3B-Instruct,lowest_stress,DayOne Nusajaya,1.0,0,0.0
+Qwen2.5-3B-Instruct,lowest_stress,Google Waltham Cross,7.78,0,0.0
+Qwen2.5-3B-Instruct,lowest_stress,Start Campus Sines,10.44,0,0.0
+Llama-3.2-3B-Instruct,round_robin,Colossus 2,1.0,73,0.11162079510703364
+Llama-3.2-3B-Instruct,round_robin,MS Fairwater Atlanta,3.34,73,0.11162079510703364
+Llama-3.2-3B-Instruct,round_robin,Meta Prometheus,6.66,73,0.11162079510703364
+Llama-3.2-3B-Instruct,round_robin,Anthropic-Amazon New Carlisle,8.66,73,0.11162079510703364
+Llama-3.2-3B-Instruct,round_robin,MS Fairwater Wisconsin,6.34,73,0.11162079510703364
+Llama-3.2-3B-Instruct,round_robin,Huawei Horinger,11.0,73,0.11162079510703364
+Llama-3.2-3B-Instruct,round_robin,DayOne Nusajaya,1.0,72,0.11009174311926606
+Llama-3.2-3B-Instruct,round_robin,Google Waltham Cross,7.78,72,0.11009174311926606
+Llama-3.2-3B-Instruct,round_robin,Start Campus Sines,10.44,72,0.11009174311926606
+Llama-3.2-3B-Instruct,sustainai,Colossus 2,1.0,197,0.3012232415902141
+Llama-3.2-3B-Instruct,sustainai,MS Fairwater Atlanta,3.34,195,0.2981651376146789
+Llama-3.2-3B-Instruct,sustainai,Meta Prometheus,6.66,12,0.01834862385321101
+Llama-3.2-3B-Instruct,sustainai,Anthropic-Amazon New Carlisle,8.66,0,0.0
+Llama-3.2-3B-Instruct,sustainai,MS Fairwater Wisconsin,6.34,53,0.08103975535168195
+Llama-3.2-3B-Instruct,sustainai,Huawei Horinger,11.0,0,0.0
+Llama-3.2-3B-Instruct,sustainai,DayOne Nusajaya,1.0,197,0.3012232415902141
+Llama-3.2-3B-Instruct,sustainai,Google Waltham Cross,7.78,0,0.0
+Llama-3.2-3B-Instruct,sustainai,Start Campus Sines,10.44,0,0.0
+Llama-3.2-3B-Instruct,sustainai_no_feedback,Colossus 2,1.0,199,0.30428134556574926
+Llama-3.2-3B-Instruct,sustainai_no_feedback,MS Fairwater Atlanta,3.34,195,0.2981651376146789
+Llama-3.2-3B-Instruct,sustainai_no_feedback,Meta Prometheus,6.66,0,0.0
+Llama-3.2-3B-Instruct,sustainai_no_feedback,Anthropic-Amazon New Carlisle,8.66,0,0.0
+Llama-3.2-3B-Instruct,sustainai_no_feedback,MS Fairwater Wisconsin,6.34,65,0.09938837920489296
+Llama-3.2-3B-Instruct,sustainai_no_feedback,Huawei Horinger,11.0,0,0.0
+Llama-3.2-3B-Instruct,sustainai_no_feedback,DayOne Nusajaya,1.0,195,0.2981651376146789
+Llama-3.2-3B-Instruct,sustainai_no_feedback,Google Waltham Cross,7.78,0,0.0
+Llama-3.2-3B-Instruct,sustainai_no_feedback,Start Campus Sines,10.44,0,0.0
+Llama-3.2-3B-Instruct,lowest_stress,Colossus 2,1.0,654,1.0
+Llama-3.2-3B-Instruct,lowest_stress,MS Fairwater Atlanta,3.34,0,0.0
+Llama-3.2-3B-Instruct,lowest_stress,Meta Prometheus,6.66,0,0.0
+Llama-3.2-3B-Instruct,lowest_stress,Anthropic-Amazon New Carlisle,8.66,0,0.0
+Llama-3.2-3B-Instruct,lowest_stress,MS Fairwater Wisconsin,6.34,0,0.0
+Llama-3.2-3B-Instruct,lowest_stress,Huawei Horinger,11.0,0,0.0
+Llama-3.2-3B-Instruct,lowest_stress,DayOne Nusajaya,1.0,0,0.0
+Llama-3.2-3B-Instruct,lowest_stress,Google Waltham Cross,7.78,0,0.0
+Llama-3.2-3B-Instruct,lowest_stress,Start Campus Sines,10.44,0,0.0
+gemma-2-9b-it,round_robin,Colossus 2,1.0,73,0.11162079510703364
+gemma-2-9b-it,round_robin,MS Fairwater Atlanta,3.34,73,0.11162079510703364
+gemma-2-9b-it,round_robin,Meta Prometheus,6.66,73,0.11162079510703364
+gemma-2-9b-it,round_robin,Anthropic-Amazon New Carlisle,8.66,73,0.11162079510703364
+gemma-2-9b-it,round_robin,MS Fairwater Wisconsin,6.34,73,0.11162079510703364
+gemma-2-9b-it,round_robin,Huawei Horinger,11.0,73,0.11162079510703364
+gemma-2-9b-it,round_robin,DayOne Nusajaya,1.0,72,0.11009174311926606
+gemma-2-9b-it,round_robin,Google Waltham Cross,7.78,72,0.11009174311926606
+gemma-2-9b-it,round_robin,Start Campus Sines,10.44,72,0.11009174311926606
+gemma-2-9b-it,sustainai,Colossus 2,1.0,197,0.3012232415902141
+gemma-2-9b-it,sustainai,MS Fairwater Atlanta,3.34,195,0.2981651376146789
+gemma-2-9b-it,sustainai,Meta Prometheus,6.66,0,0.0
+gemma-2-9b-it,sustainai,Anthropic-Amazon New Carlisle,8.66,0,0.0
+gemma-2-9b-it,sustainai,MS Fairwater Wisconsin,6.34,65,0.09938837920489296
+gemma-2-9b-it,sustainai,Huawei Horinger,11.0,0,0.0
+gemma-2-9b-it,sustainai,DayOne Nusajaya,1.0,197,0.3012232415902141
+gemma-2-9b-it,sustainai,Google Waltham Cross,7.78,0,0.0
+gemma-2-9b-it,sustainai,Start Campus Sines,10.44,0,0.0
+gemma-2-9b-it,sustainai_no_feedback,Colossus 2,1.0,199,0.30428134556574926
+gemma-2-9b-it,sustainai_no_feedback,MS Fairwater Atlanta,3.34,195,0.2981651376146789
+gemma-2-9b-it,sustainai_no_feedback,Meta Prometheus,6.66,0,0.0
+gemma-2-9b-it,sustainai_no_feedback,Anthropic-Amazon New Carlisle,8.66,0,0.0
+gemma-2-9b-it,sustainai_no_feedback,MS Fairwater Wisconsin,6.34,65,0.09938837920489296
+gemma-2-9b-it,sustainai_no_feedback,Huawei Horinger,11.0,0,0.0
+gemma-2-9b-it,sustainai_no_feedback,DayOne Nusajaya,1.0,195,0.2981651376146789
+gemma-2-9b-it,sustainai_no_feedback,Google Waltham Cross,7.78,0,0.0
+gemma-2-9b-it,sustainai_no_feedback,Start Campus Sines,10.44,0,0.0
+gemma-2-9b-it,lowest_stress,Colossus 2,1.0,654,1.0
+gemma-2-9b-it,lowest_stress,MS Fairwater Atlanta,3.34,0,0.0
+gemma-2-9b-it,lowest_stress,Meta Prometheus,6.66,0,0.0
+gemma-2-9b-it,lowest_stress,Anthropic-Amazon New Carlisle,8.66,0,0.0
+gemma-2-9b-it,lowest_stress,MS Fairwater Wisconsin,6.34,0,0.0
+gemma-2-9b-it,lowest_stress,Huawei Horinger,11.0,0,0.0
+gemma-2-9b-it,lowest_stress,DayOne Nusajaya,1.0,0,0.0
+gemma-2-9b-it,lowest_stress,Google Waltham Cross,7.78,0,0.0
+gemma-2-9b-it,lowest_stress,Start Campus Sines,10.44,0,0.0

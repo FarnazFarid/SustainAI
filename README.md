@@ -152,37 +152,27 @@ development.
 The two experimental configurations should not be used
 interchangeably to reproduce manuscript tables or figures.
 
-## Environmental Measurement
+### Environmental Estimation Assumptions
 
-The SustainAI experiments measure inference duration and
-sample GPU power immediately before and after model generation.
+The revised experiment uses:
 
-GPU energy consumption is approximated using these two
-power readings and the inference duration.
+- **Water-use reference factor:** 1.8 L/kWh
+- **Power Usage Effectiveness (PUE):** 1.2
 
-Water consumption is then estimated using reference assumptions.
+Estimated GPU energy is multiplied by the assumed PUE
+and water-use reference factor to calculate modelled
+water consumption.
 
-The revised experiment uses the following modelling assumptions:
+The original manuscript analysis uses a different
+water-estimation approach, documented in the original
+analysis code and data dictionary.
 
-- **Physical water-use reference:** 1.8 L/kWh
-- **PUE assumption:** 1.2
+Neither experiment directly measures data-centre water
+consumption. GPU energy is approximated using power
+readings collected before and after inference.
 
-Estimated GPU energy is multiplied by the assumed PUE and water-use reference factor to calculate modelled water consumption.
-
-These values are illustrative assumptions, not direct measurements of data-centre energy or water consumption.
-
-The original manuscript analysis uses its separately
-documented water-estimation methodology.
-
-These calculations provide modelled estimates rather than
-direct measurements of data-centre water consumption.
-
-The estimates do not capture all infrastructure components,
+These estimates exclude some infrastructure components,
 including CPU, memory, networking and embodied impacts.
-
-The original analysis also examines whether incorrect
-responses consume more resources rather than assuming
-a fixed environmental penalty for incorrect predictions.
 
 ## What SustainAI Adds
 

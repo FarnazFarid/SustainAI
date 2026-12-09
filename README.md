@@ -2,126 +2,240 @@
 
 ## Open Infrastructure for Environmentally Accountable AI
 
-**SustainAI** is a research project exploring how the environmental impact of generative AI, particularly energy and water use during AI inference, can be made more visible, measurable and actionable.
+**SustainAI** is a research project exploring how the environmental
+impact of generative AI, particularly energy and water use during
+AI inference, can be made more visible, measurable and actionable.
+
+The project aims to help researchers, developers, organisations and
+communities better understand the environmental costs of AI and
+make more informed decisions about its use.
 
 ## Run the Prototype
 
-The SustainAI experimental notebook can be viewed on GitHub or opened directly in Google Colab.
+SustainAI provides experimental notebooks that can be viewed on
+GitHub or opened in Google Colab.
 
-[Open SustainAI in Google Colab](https://colab.research.google.com/github/FarnazFarid/SustainAI/blob/main/SustainAI.ipynb)
+The repository contains two experimental configurations:
+
+- **Original manuscript experiment:** The five-model evaluation
+  supporting the SustainAI research manuscript.
+- **Revised experiment:** A subsequent five-model evaluation using
+  updated model configurations and environmental assumptions.
+
+### Experimental Code
+
+- [Original manuscript experiment](code/original_journal_experiment.ipynb)
+- [Original water and routing analysis](code/water_routing_analysis.py)
+- [Revised five-model experiment](code/revised_five_model_experiment.ipynb)
+
+The original and revised experiments are preserved separately
+because they use different configurations and should not be
+treated as directly interchangeable.
 
 ## Current Prototype
 
-The current experimental prototype compares multiple open-weight language models and investigates:
+The current experimental prototype compares five open-weight
+language models:
+
+1. Gemma 2 2B
+2. Gemma 2 9B
+3. Phi-3 Mini
+4. Qwen 2.5 3B
+5. Llama 3.2 3B
+
+The research investigates:
 
 - AI inference performance
 - GPU power use
-- estimated energy consumption
-- estimated water consumption
-- differences between AI models
-- the relationship between response quality and resource use
-
-The current public evaluation includes **Gemma, Phi, Qwen and Llama**.
+- Estimated energy consumption
+- Estimated water consumption
+- Differences between AI models
+- Relationships between response quality and resource use
+- Regional water-stress implications
+- Water-aware routing strategies
 
 ## Reproducible Evaluation
 
-The current public SustainAI evaluation compares four open-weight language models across the same 654 evaluation cases per model, producing **2,616 inference runs** in total.
+SustainAI evaluates five language models using 654
+mental-health misinformation cases per model.
 
-The evaluation examines task performance alongside estimated environmental measures, including:
+Each complete five-model evaluation therefore contains
+3,270 inference records.
 
-- estimated water use per inference
-- total estimated water use
-- water use per correct response
-- differences between correct and incorrect responses
-- accuracy, precision, recall, F1 and specificity
+The evaluation examines:
 
-The results illustrate why environmental efficiency should not be evaluated independently of model usefulness. A model can appear efficient or accurate under one metric while performing poorly on the task that matters.
+- Classification accuracy
+- Precision, recall, F1 and specificity
+- Estimated GPU energy consumption
+- Estimated water use per inference
+- Total estimated water consumption
+- Water use per correct response
+- Differences between correct and incorrect responses
 
-Model-level summaries are available in the [`results`](results/) directory:
+These measures help examine environmental efficiency
+alongside model usefulness.
 
-- [`sustainai_model_summary.csv`](results/sustainai_model_summary.csv)
-- [`correct_vs_incorrect_comparison.csv`](results/correct_vs_incorrect_comparison.csv)
-### Relationship to the Preprint
+A model may appear efficient under one measure while
+performing poorly on the classification task.
 
-The accompanying SustainAI preprint reports the broader study with five models across 3,270 inference runs. This public repository currently provides a reproducible evaluation for four of those models across 654 common evaluation cases per model (2,616 inference runs).
+### Original Manuscript Experiments
 
-The fifth model in the broader study, Gemma-2-9B-IT, was evaluated using 4-bit NF4 quantisation and is not currently included in the public reproduction. Results from the public reproduction and the broader preprint should therefore be interpreted within their respective experimental settings.
+The original experiments underpin the SustainAI research manuscript.
+
+Four models used FP16/BF16 precision, while Gemma 2 9B
+was evaluated separately using 4-bit NF4 quantisation.
+
+The original analysis includes:
+
+- Model performance evaluation
+- GPU energy estimation
+- Estimated physical water consumption
+- Regional water-stress analysis
+- Statistical comparisons of correct and incorrect responses
+- Offline water-aware routing simulations
+
+**Original results:**
+
+[View original experimental results](results/original/)
+
+[View original data dictionary](results/original/data_dictionary.md)
+
+**Original code:**
+
+[Original experiment notebook](code/original_experiment.ipynb)
+
+[Water and routing analysis](code/water_routing_analysis.py)
+
+### Revised Experiments
+
+The revised evaluation uses updated model configurations
+and environmental estimation assumptions.
+
+In particular, Gemma 2 9B uses FP16/BF16 rather than
+the original 4-bit NF4 configuration.
+
+The revised results include:
+
+- Individual model summaries
+- Combined five-model performance results
+- Estimated energy and water consumption
+- Correct-versus-incorrect environmental comparisons
+
+The revised Gemma 9B model summary contains 654 evaluations.
+However, its available correct-versus-incorrect comparison
+is based on a separate 30-case pilot.
+
+**Revised results:**
+
+[View revised experimental results](results/revised/)
+
+**Revised code:**
+
+[Revised five-model notebook](code/revised_five_model_experiment.ipynb)
+
+### Reproducibility Note
+
+The original manuscript results should be examined using
+the original experimental notebook, inference records and
+water-routing analysis script.
+
+The revised experiment represents subsequent methodological
+development.
+
+The two experimental configurations should not be used
+interchangeably to reproduce manuscript tables or figures.
 
 ## Environmental Measurement
 
-The current prototype measures inference time and samples GPU power consumption during model execution.
+The SustainAI experiments measure inference duration and
+sample GPU power immediately before and after model generation.
 
-Energy and water impacts are then estimated using explicitly stated modelling assumptions.
+GPU energy consumption is approximated using these two
+power readings and the inference duration.
 
-Current reference assumptions include:
+Water consumption is then estimated using reference assumptions.
+
+The revised experiment uses the following modelling assumptions:
 
 - **Physical water-use reference:** 1.8 L/kWh
+- **PUE assumption:** 1.2
 
-These values are modelling assumptions and should not be interpreted as direct measurements of data-centre water consumption. The current implementation also does not apply an arbitrary environmental penalty to incorrect responses. Instead, correct and incorrect outputs are compared empirically.
+Estimated GPU energy is multiplied by the assumed PUE and water-use reference factor to calculate modelled water consumption.
+
+These values are illustrative assumptions, not direct measurements of data-centre energy or water consumption.
+
+The original manuscript analysis uses its separately
+documented water-estimation methodology.
+
+These calculations provide modelled estimates rather than
+direct measurements of data-centre water consumption.
+
+The estimates do not capture all infrastructure components,
+including CPU, memory, networking and embodied impacts.
+
+The original analysis also examines whether incorrect
+responses consume more resources rather than assuming
+a fixed environmental penalty for incorrect predictions.
 
 ## What SustainAI Adds
 
-SustainAI treats environmental accountability as more than raw water consumption.
+SustainAI treats environmental accountability as more
+than raw water consumption.
 
-The framework brings together:
+The research brings together:
 
-- inference-level energy and physical-water estimation
-- regional water-stress context
-- reliability-aware measures such as water per correct answer
-- comparison of environmental cost for correct and incorrect responses
-- capacity-aware water-conscious routing
-- user-facing environmental transparency
-- human-centred and community-responsive design
+- Inference-level energy and physical-water estimation
+- Regional water-stress context
+- Reliability-aware measures such as water per correct answer
+- Comparisons of environmental costs for correct and incorrect responses
+- Capacity-aware water-conscious routing
+- User-facing environmental transparency
+- Human-centred and community-responsive design
 
-The aim is to move AI water accountability beyond infrastructure-level optimisation towards information and tools that researchers, organisations, developers and everyday AI users can understand and act on.
+The aim is to move AI water accountability beyond
+infrastructure-level optimisation towards information
+and tools that researchers, organisations, developers
+and everyday AI users can understand and act on.
 
 ## Water-Aware Routing
 
-The broader SustainAI framework evaluates routing across nine real-world AI data-centre locations used as simulated regional scenarios.
+The original SustainAI analysis evaluates routing across
+nine modelled data-centre locations.
 
-Inference is not physically executed at these nine locations. Regional location affects the stress-adjusted environmental impact through geographic water-stress information.
+Inference was not physically executed at these locations.
 
-The framework compares:
+Instead, the analysis uses previously recorded inference
+energy values and applies regional water-stress assumptions
+to compare routing strategies.
 
-- round-robin routing
-- lowest-water-stress routing
-- SustainAI routing with a 30% rolling capacity constraint
+The analysis considers:
 
-This allows SustainAI to examine the trade-off between reducing water stress and avoiding concentration of AI workloads in a single location.
+- Round-robin routing
+- Lowest-water-stress routing
+- SustainAI routing with a rolling capacity constraint
+- SustainAI routing without feedback
+
+The original implementation uses a rolling 50-request
+window and a maximum of 15 requests per location
+within that window.
+
+This allows SustainAI to investigate the trade-off between
+reducing modelled water-stress impact and avoiding excessive
+workload concentration at one location.
+
+The routing results are from offline simulations.
+They do not demonstrate measured water savings from
+real-world data-centre deployments.
+
+The regional water-stress values are modelling inputs,
+and their geographic provenance requires independent verification.
 
 ## Evaluation Dataset
 
-The current misinformation-classification experiment uses the **MentalMisinfo** dataset introduced by Nguyen et al. (2025).
+The misinformation-classification experiment uses the
+**MentalMisinfo** dataset introduced by Nguyen et al. (2025).
 
-The dataset is not redistributed through this repository. Instructions and citation details are provided in the [`data`](data/) directory.
+The dataset is not redistributed through this repository.
 
-### Dataset Reference
-
-V. C. Nguyen, M. Jain, A. Chauhan, H. J. Soled, S. A. Lesmes, Z. Li, M. L. Birnbaum, S. X. Tang, S. Kumar, and M. De Choudhury, “Supporters and Skeptics: LLM-Based Analysis of Engagement with Mental Health (Mis)Information Content on Video-Sharing Platforms,” *Proceedings of the International AAAI Conference on Web and Social Media (ICWSM)*, vol. 19, 2025, pp. 1329–1345.
-
-**DOI:** [10.1609/icwsm.v19i1.35875](https://doi.org/10.1609/icwsm.v19i1.35875)
-
-## Project Status
-
-SustainAI is currently an **early-stage research prototype**.
-
-The longer-term goal is to develop open infrastructure that can help researchers, developers, organisations and AI users better understand and act on the environmental implications of AI use.
-
-## Related Research
-
-SustainAI builds on research into the environmental impacts of AI inference and the development of water-aware approaches to environmentally accountable AI.
-
-**Preprint:** *Beyond the Last Truffula Tree: SustainAI - A Water-Aware, Closed-Loop Framework for Environmentally Accountable AI*
-
-[Read the preprint on arXiv](https://arxiv.org/pdf/2609.30747)
-
-## Citation
-
-If you use or build on SustainAI, please cite the related preprint:
-
-> *Beyond the Last Truffula Tree: SustainAI - A Water-Aware, Closed-Loop Framework for Environmentally Accountable AI.* arXiv preprint, 2026. [https://arxiv.org/pdf/2609.30747](https://arxiv.org/pdf/2609.30747)
-
-## Research Lead
-
-**Dr Farnaz Farid**  
-Western Sydney University
+Instructions and citation details are available in the
+[data directory

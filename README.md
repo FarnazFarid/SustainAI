@@ -238,4 +238,71 @@ The misinformation-classification experiment uses the
 The dataset is not redistributed through this repository.
 
 Instructions and citation details are available in the
-[data directory
+data/.
+
+### Dataset Reference
+
+V. C. Nguyen, M. Jain, A. Chauhan, H. J. Soled,
+S. A. Lesmes, Z. Li, M. L. Birnbaum, S. X. Tang,
+S. Kumar, and M. De Choudhury,
+
+"Supporters and Skeptics: LLM-Based Analysis of Engagement
+with Mental Health (Mis)Information Content on
+Video-Sharing Platforms,"
+
+*Proceedings of the International AAAI Conference on
+Web and Social Media (ICWSM)*, vol. 19, 2025,
+pp. 1329–1345.
+
+DOI: https://doi.org/10.1609/icwsm.v19i1.35875
+
+## Project Status
+
+SustainAI is currently an **early-stage research prototype**.
+
+The repository provides experimental code, model results
+and analysis methods.
+
+The broader goal is to develop open infrastructure that
+helps researchers, developers, organisations and AI users
+understand the environmental implications of AI use.
+
+The project has not yet demonstrated external deployment
+of its water-aware routing framework.
+
+## Related Research
+
+SustainAI builds on research into the environmental impacts
+of AI inference and the development of water-aware approaches
+to environmentally accountable AI.
+
+**Preprint:**
+
+*Beyond the Last Truffula Tree: SustainAI - A Water-Aware,
+Closed-Loop Framework for Environmentally Accountable AI*
+
+[Read the preprint on arXiv](https://arxiv.org/pdf/2609.30747)
+
+## Citation
+
+If you use or build on SustainAI, please cite the related preprint:
+
+> *Beyond the Last Truffula Tree: SustainAI - A Water-Aware,
+> Closed-Loop Framework for Environmentally Accountable AI.*
+> arXiv preprint, 2026.
+>
+> https://arxiv.org/pdf/2609.30747
+
+## Research Team and Contact
+
+**Dr Farnaz Farid**  
+Research Lead  
+Western Sydney University  
+Email: farnaz.farid@westernsydney.edu.au
+
+**Tashfia Towkee**  
+Research Contributor  
+Western Sydney University  
+Email: 22223759@student.westernsydney.edu.au
+
+For questions about SustainAI, its experimental methods, results or potential research collaborations, please contact the research team.
